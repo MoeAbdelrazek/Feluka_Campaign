@@ -159,6 +159,25 @@ footer{background:var(--s1);border-top:1px solid rgba(201,169,97,.1);padding:48p
 .footer-links a:hover{color:var(--g)}
 .footer-copy{font-size:.66rem;color:var(--m2);margin-top:22px}
 
+/* CLIP IG EMBEDS - hide likes/captions, show media only */
+.embed-clip{
+  overflow:hidden;
+  max-height:390px;
+  border-radius:0 0 var(--r) var(--r);
+  position:relative;
+}
+.embed-clip blockquote{
+  margin:0!important;
+  transform:translateY(0);
+}
+/* TikTok clips are taller (vertical video) */
+.tt-clip{
+  overflow:hidden;
+  max-height:480px;
+  border-radius:0 0 var(--r) var(--r);
+  position:relative;
+}
+
 /* RESPONSIVE */
 @media(max-width:960px){
   .embed-grid{grid-template-columns:1fr}
@@ -270,31 +289,31 @@ footer{background:var(--s1);border-top:1px solid rgba(201,169,97,.1);padding:48p
       <div class="embed-grid">
         <div class="embed-card">
           <p class="embed-label">Reel · Food Film</p>
-          <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/DHInLu9PY7q/?utm_source=ig_embed&utm_campaign=loading" data-instgrm-version="14" style="background:#FFF;border:0;border-radius:0;margin:1px;max-width:100%;min-width:0;padding:0;width:100%"><div style="padding:16px"><a href="https://www.instagram.com/reel/DHInLu9PY7q/?utm_source=ig_embed&utm_campaign=loading" target="_blank">View on Instagram</a></div></blockquote>
+          <div class="embed-clip"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DHInLu9PY7q/?utm_source=ig_embed&utm_campaign=loading" data-instgrm-version="14" style="background:#FFF;border:0;border-radius:0;margin:1px;max-width:100%;min-width:0;padding:0;width:100%"><div style="padding:16px"><a href="https://www.instagram.com/reel/DHInLu9PY7q/?utm_source=ig_embed&utm_campaign=loading" target="_blank">View on Instagram</a></div></blockquote></div>
         </div>
         <div class="embed-card">
           <p class="embed-label">Post · Menu Feature</p>
-          <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/DGk_10sID-Y/?utm_source=ig_embed&utm_campaign=loading" data-instgrm-version="14" style="background:#FFF;border:0;border-radius:0;margin:1px;max-width:100%;min-width:0;padding:0;width:100%"><div style="padding:16px"><a href="https://www.instagram.com/p/DGk_10sID-Y/?utm_source=ig_embed&utm_campaign=loading" target="_blank">View on Instagram</a></div></blockquote>
+          <div class="embed-clip"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DGk_10sID-Y/?utm_source=ig_embed&utm_campaign=loading" data-instgrm-version="14" style="background:#FFF;border:0;border-radius:0;margin:1px;max-width:100%;min-width:0;padding:0;width:100%"><div style="padding:16px"><a href="https://www.instagram.com/p/DGk_10sID-Y/?utm_source=ig_embed&utm_campaign=loading" target="_blank">View on Instagram</a></div></blockquote></div>
         </div>
         <div class="embed-card">
           <p class="embed-label">Reel · Atmosphere</p>
-          <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/DGK3iA6PTQC/?utm_source=ig_embed&utm_campaign=loading" data-instgrm-version="14" style="background:#FFF;border:0;border-radius:0;margin:1px;max-width:100%;min-width:0;padding:0;width:100%"><div style="padding:16px"><a href="https://www.instagram.com/reel/DGK3iA6PTQC/?utm_source=ig_embed&utm_campaign=loading" target="_blank">View on Instagram</a></div></blockquote>
+          <div class="embed-clip"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DGK3iA6PTQC/?utm_source=ig_embed&utm_campaign=loading" data-instgrm-version="14" style="background:#FFF;border:0;border-radius:0;margin:1px;max-width:100%;min-width:0;padding:0;width:100%"><div style="padding:16px"><a href="https://www.instagram.com/reel/DGK3iA6PTQC/?utm_source=ig_embed&utm_campaign=loading" target="_blank">View on Instagram</a></div></blockquote></div>
         </div>
         <div class="embed-card">
           <p class="embed-label">Post · Brand Visual</p>
-          <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/DF422NogLiO/?utm_source=ig_embed&utm_campaign=loading" data-instgrm-version="14" style="background:#FFF;border:0;border-radius:0;margin:1px;max-width:100%;min-width:0;padding:0;width:100%"><div style="padding:16px"><a href="https://www.instagram.com/p/DF422NogLiO/?utm_source=ig_embed&utm_campaign=loading" target="_blank">View on Instagram</a></div></blockquote>
+          <div class="embed-clip"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DF422NogLiO/?utm_source=ig_embed&utm_campaign=loading" data-instgrm-version="14" style="background:#FFF;border:0;border-radius:0;margin:1px;max-width:100%;min-width:0;padding:0;width:100%"><div style="padding:16px"><a href="https://www.instagram.com/p/DF422NogLiO/?utm_source=ig_embed&utm_campaign=loading" target="_blank">View on Instagram</a></div></blockquote></div>
         </div>
         <div class="embed-card">
           <p class="embed-label">Post · Dish Spotlight</p>
-          <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/DFuw8zsA1Ls/?utm_source=ig_embed&utm_campaign=loading" data-instgrm-version="14" style="background:#FFF;border:0;border-radius:0;margin:1px;max-width:100%;min-width:0;padding:0;width:100%"><div style="padding:16px"><a href="https://www.instagram.com/p/DFuw8zsA1Ls/?utm_source=ig_embed&utm_campaign=loading" target="_blank">View on Instagram</a></div></blockquote>
+          <div class="embed-clip"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DFuw8zsA1Ls/?utm_source=ig_embed&utm_campaign=loading" data-instgrm-version="14" style="background:#FFF;border:0;border-radius:0;margin:1px;max-width:100%;min-width:0;padding:0;width:100%"><div style="padding:16px"><a href="https://www.instagram.com/p/DFuw8zsA1Ls/?utm_source=ig_embed&utm_campaign=loading" target="_blank">View on Instagram</a></div></blockquote></div>
         </div>
         <div class="embed-card">
           <p class="embed-label">Post · Lifestyle</p>
-          <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/DGqhF-EsiS9/?utm_source=ig_embed&utm_campaign=loading" data-instgrm-version="14" style="background:#FFF;border:0;border-radius:0;margin:1px;max-width:100%;min-width:0;padding:0;width:100%"><div style="padding:16px"><a href="https://www.instagram.com/p/DGqhF-EsiS9/?utm_source=ig_embed&utm_campaign=loading" target="_blank">View on Instagram</a></div></blockquote>
+          <div class="embed-clip"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DGqhF-EsiS9/?utm_source=ig_embed&utm_campaign=loading" data-instgrm-version="14" style="background:#FFF;border:0;border-radius:0;margin:1px;max-width:100%;min-width:0;padding:0;width:100%"><div style="padding:16px"><a href="https://www.instagram.com/p/DGqhF-EsiS9/?utm_source=ig_embed&utm_campaign=loading" target="_blank">View on Instagram</a></div></blockquote></div>
         </div>
         <div class="embed-card" style="grid-column:2">
           <p class="embed-label">Post · Seasonal</p>
-          <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/DHWE9G9v2P8/?utm_source=ig_embed&utm_campaign=loading" data-instgrm-version="14" style="background:#FFF;border:0;border-radius:0;margin:1px;max-width:100%;min-width:0;padding:0;width:100%"><div style="padding:16px"><a href="https://www.instagram.com/p/DHWE9G9v2P8/?utm_source=ig_embed&utm_campaign=loading" target="_blank">View on Instagram</a></div></blockquote>
+          <div class="embed-clip"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DHWE9G9v2P8/?utm_source=ig_embed&utm_campaign=loading" data-instgrm-version="14" style="background:#FFF;border:0;border-radius:0;margin:1px;max-width:100%;min-width:0;padding:0;width:100%"><div style="padding:16px"><a href="https://www.instagram.com/p/DHWE9G9v2P8/?utm_source=ig_embed&utm_campaign=loading" target="_blank">View on Instagram</a></div></blockquote></div>
         </div>
       </div>
     </div>
@@ -306,15 +325,15 @@ footer{background:var(--s1);border-top:1px solid rgba(201,169,97,.1);padding:48p
       <div class="embed-grid">
         <div class="embed-card">
           <p class="embed-label">TikTok · Brand Film</p>
-          <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@feluka_sa/video/7475237340278033682" data-video-id="7475237340278033682" style="max-width:100%;min-width:0;border:none;box-shadow:none;margin:0;background:#000"><section><a target="_blank" title="@feluka_sa" href="https://www.tiktok.com/@feluka_sa?refer=embed">@feluka_sa</a></section></blockquote>
+          <div class="tt-clip"><blockquote class="tiktok-embed" cite="https://www.tiktok.com/@feluka_sa/video/7475237340278033682" data-video-id="7475237340278033682" style="max-width:100%;min-width:0;border:none;box-shadow:none;margin:0;background:#000"><section><a target="_blank" title="@feluka_sa" href="https://www.tiktok.com/@feluka_sa?refer=embed">@feluka_sa</a></section></blockquote></div>
         </div>
         <div class="embed-card">
           <p class="embed-label">TikTok · Restaurant Tour</p>
-          <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@feluka_sa/video/7443385162835987719" data-video-id="7443385162835987719" style="max-width:100%;min-width:0;border:none;box-shadow:none;margin:0;background:#000"><section><a target="_blank" title="@feluka_sa" href="https://www.tiktok.com/@feluka_sa?refer=embed">@feluka_sa</a></section></blockquote>
+          <div class="tt-clip"><blockquote class="tiktok-embed" cite="https://www.tiktok.com/@feluka_sa/video/7443385162835987719" data-video-id="7443385162835987719" style="max-width:100%;min-width:0;border:none;box-shadow:none;margin:0;background:#000"><section><a target="_blank" title="@feluka_sa" href="https://www.tiktok.com/@feluka_sa?refer=embed">@feluka_sa</a></section></blockquote></div>
         </div>
         <div class="embed-card">
           <p class="embed-label">TikTok · Seafood Feature</p>
-          <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@feluka_sa/video/7445940480979995912" data-video-id="7445940480979995912" style="max-width:100%;min-width:0;border:none;box-shadow:none;margin:0;background:#000"><section><a target="_blank" title="@feluka_sa" href="https://www.tiktok.com/@feluka_sa?refer=embed">@feluka_sa</a></section></blockquote>
+          <div class="tt-clip"><blockquote class="tiktok-embed" cite="https://www.tiktok.com/@feluka_sa/video/7445940480979995912" data-video-id="7445940480979995912" style="max-width:100%;min-width:0;border:none;box-shadow:none;margin:0;background:#000"><section><a target="_blank" title="@feluka_sa" href="https://www.tiktok.com/@feluka_sa?refer=embed">@feluka_sa</a></section></blockquote></div>
         </div>
       </div>
     </div>
